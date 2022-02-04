@@ -10,6 +10,7 @@ In this module, you will:
 <li>Secure webhook payloads with a secret</li>
 </ul>
 <br/>
-<a href="https://docs.microsoft.com/en-us/learn/modules/monitor-github-events-with-a-function-triggered-by-a-webhook">
+<a href="https://docs.microsoft.com/en-us/learn/modules/monitor-github-events-with-a-function-triggered-by-a-webhook"
+target="_blank">
 Reference
 </a>
